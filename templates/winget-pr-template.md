@@ -12,15 +12,15 @@ Info: [PHP %versionmajor%.%versionminor%](https://windows.php.net/download#php-%
 
 ---
 
-Checklist for Pull Requests
-- [x] Have you signed the [Contributor License Agreement](https://cla.opensource.microsoft.com/microsoft/winget-pkgs)?
-- [ ] Is there a linked Issue?
+## ✅ Checklist
 
-Manifests
-- [x] Have you checked that there aren't other open [pull requests](https://github.com/microsoft/winget-pkgs/pulls) for the same manifest update/change?
+- [x] Signed the [Contributor License Agreement](https://cla.opensource.microsoft.com)
+- [ ] Linked to an issue (if applicable)
+
+## 📦 Manifest Checklist
+
+- [x] Checked that there aren't other open [pull requests](https://github.com/microsoft/winget-pkgs/pulls) for the same manifest update/change
 - [x] This PR only modifies one (1) manifest
-- [x] Have you [validated](https://github.com/microsoft/winget-pkgs/blob/master/doc/Authoring.md#validation) your manifest locally with `winget validate --manifest <path>`?
-- [x] Have you tested your manifest locally with `winget install --manifest <path>`?
-- [x] Does your manifest conform to the [%manifest-version-small% schema](https://github.com/microsoft/winget-pkgs/tree/master/doc/manifest/schema/%manifest-version%)?
-
----
+- [x] Validated manifest locally with `winget validate --manifest <path>` ([validation guide](https://github.com/microsoft/winget-pkgs/blob/master/doc/ValidationFailureGuide.md))
+- [x] Tested manifest locally with `winget install --manifest <path>`
+- [x] Manifest conforms to the [1.28 schema](https://github.com/microsoft/winget-pkgs/tree/master/doc/manifest/schema/1.28.0)
