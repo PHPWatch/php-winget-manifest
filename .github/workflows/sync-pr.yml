@@ -61,6 +61,15 @@ jobs:
             php-version-minor: 5
             ts: '/NTS'
 
+          - php-version: '8.6'
+            php-version-major: 8
+            php-version-minor: 6
+            ts: ''
+          - php-version: '8.6'
+            php-version-major: 8
+            php-version-minor: 6
+            ts: '/NTS'
+
     steps:
       - uses: actions/checkout@v7
         with:
