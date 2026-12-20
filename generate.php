@@ -87,7 +87,7 @@ final class ManifestGenerator {
 
         $releaseKey = '/^';
         $releaseKey .= $this->threadSafety ? 'ts' : 'nts';
-        $releaseKey .= '-(?:vs17|vs16|VC15|vc15)-(?<arch>x86|x64)$/';
+        $releaseKey .= '-(?:vs17|vs16|VC15|vc15|vs18)-(?<arch>x86|x64)$/';
 
         $parsedReleases = [];
         $releaseDate = null;
