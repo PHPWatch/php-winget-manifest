@@ -12,7 +12,7 @@ final class ManifestGenerator {
     private readonly bool $threadSafety;
     private readonly string $version;
 	
-	private const string MANIFEST_VERSION = '1.28';
+	private const string MANIFEST_VERSION = '1.28.0';
 	private const string MANIFEST_VERSION_MINI = '1.28';
 
     public static function getHelp(): string {

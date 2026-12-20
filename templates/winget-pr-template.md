@@ -23,4 +23,4 @@ Info: [PHP %versionmajor%.%versionminor%](https://windows.php.net/download#php-%
 - [x] This PR only modifies one (1) manifest
 - [x] Validated manifest locally with `winget validate --manifest <path>` ([validation guide](https://github.com/microsoft/winget-pkgs/blob/master/doc/ValidationFailureGuide.md))
 - [x] Tested manifest locally with `winget install --manifest <path>`
-- [x] Manifest conforms to the [1.28 schema](https://github.com/microsoft/winget-pkgs/tree/master/doc/manifest/schema/1.28.0)
+- [x] Manifest conforms to the [%manifest-version-small% schema](https://github.com/microsoft/winget-pkgs/tree/master/doc/manifest/schema/%manifest-version%)
