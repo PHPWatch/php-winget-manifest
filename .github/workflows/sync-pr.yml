@@ -24,14 +24,6 @@ jobs:
       max-parallel: 1
       matrix:
         include:
-          - php-version: '8.1'
-            php-version-major: 8
-            php-version-minor: 1
-            ts: ''
-          - php-version: '8.1'
-            php-version-major: 8
-            php-version-minor: 1
-            ts: '/NTS'
 
           - php-version: '8.2'
             php-version-major: 8
